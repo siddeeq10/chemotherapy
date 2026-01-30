@@ -1,0 +1,59 @@
+Dataset Link : https://www.kaggle.com/datasets/ramesh6996/chemotherapy-dosage-prediction
+
+Noebook (for Model building):
+=============================
+1. Importing the packages
+2. Exploring the dataset
+	- Chemotherapy Patient Dataset 
+3. Data Preprocessing
+	- Remove the Null values
+	- Remove the Duplicates
+	- Label Encoding
+4. Data Visualization
+	- Distribution of Dosage Outcome
+	- Correlation Matrix
+5. Feature selection
+	- SelectKBest
+6. Split dataset
+	- 80/20
+7. Build the Classification models
+	- CNN
+	- CNN + LSTM
+	- CNN + GRU
+	- BiLSTM
+	- LSTM + GRU
+	- DNN
+	- XGBoost
+	- Random Forest
+	- Decision Tree
+	- KNN
+	- GradientBoost
+	- Voting Regressor
+8. Evaluate the model:
+	- Actual vs Predicted Graph
+	- Residual Graph
+	- Train/val history graph
+9. Comparing the models with MAE, RMSE, MAPE, R2 Score
+10. Comparison Graphs are generated with scores of all models.
+11. Save the best trained model
+12. Explainable AI (XAI) Visualizations
+	- Using LIME and SHAP
+
+Front-end (prediction in UI):
+=============================
+1. Frontend is developed with help of Flask Framework, along with Registration and Login setup with support of SQLite DB 
+2. For the frontend we used the data for prediction 
+3. User will provide input features
+4. The input preprocessed and predict
+5. Trained model is used for prediction 
+6. Final outcome is displayed through frontend
+
+Our Proposed:
+============
+
+The Voting Regressor model is compare with all model got better performances, which achieved an impressive R2 Score of 99.9% for Dosage Prediction. 
+
+Additionally, we employed XAI techniques such as LIME and SHAP to explain the importance of feature values used in the predictions.
+
+Furthermore, we used the Flask framework to develop a user interface that user provides input feature for predictions using the trained models on the dataset.
+
